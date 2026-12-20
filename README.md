@@ -1,2 +1,6 @@
-# VLAN-Segmentation-and-Inter-VLAN-Routing-Using-Router-on-a-Stick
-VLAN-segmented network in Cisco Packet Tracer using Router-on-a-Stick (VLAN 10 Admin, VLAN 20 Accounting, isolated VLAN 30 Engineering)
+# Cisco Packet Tracer Labs
+
+A growing collection of networking labs built and tested in Cisco Packet Tracer.
+
+## Labs
+- [01 – VLAN Segmentation & Router-on-a-Stick](./01-vlan-router-on-a-stick) – Admin (VLAN 10), Accounting (VLAN 20), and isolated Engineering (VLAN 30) using 802.1Q trunking.
